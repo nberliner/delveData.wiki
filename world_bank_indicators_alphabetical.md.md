@@ -292,60 +292,60 @@
 
 #S
 
-+ Secondary income, other sectors, payments (BoP, current US$)
++ [Secondary income, other sectors, payments (BoP, current US$)](http://data.worldbank.org/indicator/BM.TRF.PRVT.CD)
 
-+ Services, etc., value added (% of GDP)
++ [Services, etc., value added (% of GDP)](http://data.worldbank.org/indicator/NV.SRV.TETC.ZS)
 
-+ School enrollment, preprimary (% gross)
++ [School enrollment, preprimary (% gross)](http://data.worldbank.org/indicator/SE.PRE.ENRR)
 
-+ School enrollment, primary (% gross)
++ [School enrollment, primary (% gross)](http://data.worldbank.org/indicator/SE.PRM.ENRR)
 
-+ School enrollment, primary (% net)
++ [School enrollment, primary (% net)](http://data.worldbank.org/indicator/SE.PRM.NENR)
 
-+ School enrollment, secondary (% gross)
++ [School enrollment, secondary (% gross)](http://data.worldbank.org/indicator/SE.SEC.ENRR)
 
-+ School enrollment, secondary (% net)
++ [School enrollment, secondary (% net)](http://data.worldbank.org/indicator/SE.SEC.NENR)
 
-+ School enrollment, tertiary (% gross)
++ [School enrollment, tertiary (% gross)](http://data.worldbank.org/indicator/SE.TER.ENRR)
 
-+ Scientific and technical journal articles
++ [Scientific and technical journal articles](http://data.worldbank.org/indicator/IP.JRN.ARTC.SC)
 
-+ Strength of legal rights index (0=weak to 12=strong)
++ [Strength of legal rights index (0=weak to 12=strong)](http://data.worldbank.org/indicator/IC.LGL.CRED.XQ)
 
-+ S&P Global Equity Indices (annual % change)
++ [S&P Global Equity Indices (annual % change)](http://data.worldbank.org/indicator/CM.MKT.INDX.ZG)
 
 #T
 
-+ Tax payments (number)
++ [Tax payments (number)](http://data.worldbank.org/indicator/IC.TAX.PAYM)
 
-+ Technicians in R&D (per million people)
++ [Technicians in R&D (per million people)](http://data.worldbank.org/indicator/SP.POP.TECH.RD.P6)
 
-+ Total debt service (% of exports of goods, services and primary income)
++ [Total debt service (% of exports of goods, services and primary income)](http://data.worldbank.org/indicator/DT.TDS.DECT.EX.ZS)
 
-+ Total Population (in number of people)
++ [Total Population (in number of people)](http://data.worldbank.org/indicator/SP.POP.TOTL)
 
-+ Total reserves (includes gold, current US$)
++ [Total reserves (includes gold, current US$)](http://data.worldbank.org/indicator/FI.RES.TOTL.CD)
 
-+ Total tax rate (% of commercial profits)
++ [Total tax rate (% of commercial profits)](http://data.worldbank.org/indicator/IC.TAX.TOTL.CP.ZS)
 
-+ Trade in services (% of GDP) 
++ [Trade in services (% of GDP)](http://data.worldbank.org/indicator/BG.GSR.NFSV.GD.ZS)
 
-+ Trained teachers in primary education (% of total teachers)
++ [Trained teachers in primary education (% of total teachers)](http://data.worldbank.org/indicator/SE.PRM.TCAQ.ZS)
 
 #U
 
-+ Unemployment, female (% of female labor force) (modeled ILO estimate)
++ [Unemployment, female (% of female labor force) (modeled ILO estimate)](http://data.worldbank.org/indicator/SL.UEM.TOTL.FE.ZS)
 
-+ Unemployment, male (% of male labor force) (modeled ILO estimate)
++ [Unemployment, male (% of male labor force) (modeled ILO estimate)](http://data.worldbank.org/indicator/SL.UEM.TOTL.MA.ZS)
 
-+ Unemployment, total (% of total labor force) (modeled ILO estimate)
++ [Unemployment, total (% of total labor force) (modeled ILO estimate)](http://data.worldbank.org/indicator/SL.UEM.TOTL.ZS)
 
-+ Urban population
++ [Urban population](http://data.worldbank.org/indicator/SP.URB.TOTL)
 
-+ Urban population (% of total)
++ [Urban population (% of total)](http://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS)
 
-+ Urban poverty gap at national poverty lines (%)
++ [Urban poverty gap at national poverty lines (%)](http://data.worldbank.org/indicator/SI.POV.URGP)
 
 #V
 
-+ Vulnerable employment, total (% of total employment)
++ [Vulnerable employment, total (% of total employment)](http://data.worldbank.org/indicator/SL.EMP.VULN.ZS)
