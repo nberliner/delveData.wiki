@@ -7,65 +7,45 @@ From the vast indicators provided by the World Bank the following indicators wer
 
 + Agriculture, value added (% of GDP)
 
-+ Arable land (% of land area)
-
-+ Employment in agriculture (% of total employment)
-
-+ Fertilizer consumption (kilograms per hectare of arable land)
-
-+ Forest area (% of land area)
-
-+ Forest area (sq. km)
-
-+ Improved water source, rural (% of rural population with access)
-
-+ Land area (sq. km)
-
-+ Percentage of Population in Rural Areas (in % of Total Population)
-
-+ Rural population
-
-+ Permanent cropland (% of land area)
-
-+ CO2 emissions (metric tons per capita)
-
-+ Improved sanitation facilities (% of population with access)
-
-+ Income share held by lowest 20%
-
-+ Life expectancy at birth, female (years)
-
-+ Life expectancy at birth, male (years)
-
-+ Mobile cellular subscriptions (per 100 people)
-
-+ Net migration
-
-+ Net ODA received (% of GNI)
-
-+ Net ODA received per capita (current US$)
-
-+ Net official development assistance and official aid received (current US$)
-
-+ Net official development assistance received (current US$)
-
-+ Population, female (% of total)
-
-+ Primary completion rate, total (% of relevant age group)
-
-+ Proportion of seats held by women in national parliaments (%)
-
-+ Ratio of girls to boys in primary and secondary education (%)
-
-+ Vulnerable employment, total (% of total employment)
++ Alternative and nuclear energy (% of total energy use)
 
 + Access to electricity (% of population)
 
 + Annual freshwater withdrawals, total (billion cubic meters)
 
-+ CO2 emissions (kt)
++ Arable land (% of land area)
 
 + CO2 emissions (metric tons per capita)
+
++ CO2 emissions (kt)
+
++ Combustible renewables and waste (% of total energy)
+
++ Cash surplus/deficit (% of GDP)
+
++ Central government debt, total (% of GDP)
+
++ Children in employment, female (% of female children ages 7-14)
+
++ Children in employment, male (% of male children ages 7-14)
+
++ Children out of school, primary, female
+
++ Children out of school, primary, male
+
++ Current account balance (BoP, current US$)
+
++ Claims on central government (annual growth as % of broad money)
+
++ Claims on other sectors of the domestic economy (annual growth as % of broad money)
+
++ Deposit interest rate (%)
+
++ Domestic credit to private sector (% of GDP)
+
++ Depth of credit information index (0=low to 8=high)
+
++ Employment in agriculture (% of total employment)
 
 + Ease of doing business index (1=most business-friendly regulations)
 
@@ -73,79 +53,37 @@ From the vast indicators provided by the World Bank the following indicators wer
 
 + Energy use (kg of oil equivalent per capita)
 
-+ Foreign direct investment, net inflows (BoP, current US$)
-
-+ GDP (current US$)
-
-+ GNI per capita, Atlas method (current US$)
-
-+ Improved water source, rural (% of rural population with access)
-
-+ Improved water source, urban (% of urban population with access)
-
-+ Investment in energy with private participation (current US$)
-
-+ Investment in telecoms with private participation (current US$)
-
-+ Investment in transport with private participation (current US$)
-
-+ Investment in water and sanitation with private participation (current US$)
-
-+ Methane emissions (kt of CO2 equivalent)
-
-+ Nitrous oxide emissions (thousand metric tons of CO2 equivalent)
-
-+ Other greenhouse gas emissions, HFC, PFC and SF6 (thousand metric tons of CO2 equivalent)
-
-+ Population growth (annual %) 
-
-+ Population in urban agglomerations of more than 1 million (% of total population)
-
-+ Poverty headcount ratio at $1.25 a day (PPP) (% of population) 
-
-+ Total Population (in number of people)
-
-+ Urban population
-
-+ Urban population (% of total)
-
-+ Cash surplus/deficit (% of GDP)
-
-+ Central government debt, total (% of GDP)
-
-+ Current account balance (BoP, current US$)
++ Expense (% of GDP)
 
 + Exports of goods and services (% of GDP)
 
 + External debt stocks, total (DOD, current US$)
 
++ Energy imports, net (% of energy use)
+
++ Energy use (kg of oil equivalent per capita)
+
++ Fertilizer consumption (kilograms per hectare of arable land)
+
++ Forest area (% of land area)
+
++ Forest area (sq. km)
+
++ Foreign direct investment, net inflows (BoP, current US$)
+
++ Fossil fuel energy consumption (% of total)
+
++ Fish species, threatened
+
++ GDP per unit of energy use (constant 2011 PPP $ per kg of oil equivalent)
+
++ GDP (current US$)
+
++ GNI per capita, Atlas method (current US$)
+
 + Gross capital formation (% of GDP)
 
 + Gross savings (% of GDP)
-
-+ Industry, value added (% of GDP)
-
-+ Inflation, consumer prices (annual %)
-
-+ Inflation, GDP deflator (annual %)
-
-+ Personal remittances, received (current US$)
-
-+ Revenue, excluding grants (% of GDP)
-
-+ Secondary income, other sectors, payments (BoP, current US$)
-
-+ Services, etc., value added (% of GDP)
-
-+ Total debt service (% of exports of goods, services and primary income)
-
-+ Total reserves (includes gold, current US$)
-
-+ Trade in services (% of GDP) 
-
-+ Children out of school, primary, female
-
-+ Children out of school, primary, male
 
 + Government expenditure on education, total (% of GDP)
 
@@ -161,7 +99,63 @@ From the vast indicators provided by the World Bank the following indicators wer
 
 + Gross intake ratio in first grade of primary education, male (% of relevant age group)
 
++ Health expenditure per capita (current US$)
+
++ Health expenditure, public (% of total health expenditure)
+
++ Health expenditure, total (% of GDP)
+
++ Improved sanitation facilities (% of population with access)
+
++ Improved water source, rural (% of rural population with access)
+
++ Improved water source, urban (% of urban population with access)
+
++ Import value index (2000 = 100)
+
++ Informal payments to public officials (% of firms)
+
++ Internationally-recognized quality certification (% of firms)
+
++ Investment in energy with private participation (current US$)
+
++ Investment in telecoms with private participation (current US$)
+
++ Investment in transport with private participation (current US$)
+
++ Investment in water and sanitation with private participation (current US$)
+
++ Income share held by lowest 20%
+
++ Industry, value added (% of GDP)
+
++ Inflation, consumer prices (annual %)
+
++ Inflation, GDP deflator (annual %)
+
++ Income share held by fourth 20%
+
++ Income share held by highest 10%
+
++ Income share held by highest 20%
+
++ Income share held by lowest 10%
+
++ Income share held by lowest 20%
+
++ Income share held by second 20%
+
++ Income share held by third 20%
+
++ Land area (sq. km)
+
++ Life expectancy at birth, female (years)
+
++ Life expectancy at birth, male (years)
+
 + Labor force, total
+
++ Lending interest rate (%)
 
 + Literacy rate, adult total (% of people ages 15 and above)
 
@@ -170,6 +164,60 @@ From the vast indicators provided by the World Bank the following indicators wer
 + Literacy rate, youth male (% of males ages 15-24)
 
 + Literacy rate, youth total (% of people ages 15-24)
+
++ Long-term unemployment, female (% of female unemployment)
+
++ Long-term unemployment, male (% of male unemployment)
+
++ Mobile cellular subscriptions (per 100 people)
+
++ Money and quasi money growth (annual %)
+
++ Methane emissions (kt of CO2 equivalent)
+
++ Mammal species, threatened
+
++ Marine protected areas (% of territorial waters)
+
++ Military expenditure (% of central government expenditure)
+
++ Military expenditure (% of GDP)
+
++ New businesses registered (number)
+
++ Nitrous oxide emissions (thousand metric tons of CO2 equivalent)
+
++ Net migration
+
++ Net ODA received (% of GNI)
+
++ Net ODA received per capita (current US$)
+
++ Net official development assistance and official aid received (current US$)
+
++ Net official development assistance received (current US$)
+
++ Other greenhouse gas emissions, HFC, PFC and SF6 (thousand metric tons of CO2 equivalent)
+
++ Out-of-pocket health expenditure (% of private expenditure on health)
+
++ Percentage of Population in Rural Areas (in % of Total Population)
+
++ Population, female (% of total)
+
++ Population growth (annual %) 
+
++ Population in urban agglomerations of more than 1 million (% of total population)
+
++ Poverty headcount ratio at $1.25 a day (PPP) (% of population) 
+
++ Primary completion rate, total (% of relevant age group)
+
++ Proportion of seats held by women in national parliaments (%)
+
++ Permanent cropland (% of land area)
+
++ Personal remittances, received (current US$)
 
 + Persistence to last grade of primary, female (% of cohort)
 
@@ -185,6 +233,24 @@ From the vast indicators provided by the World Bank the following indicators wer
 
 + Pupil-teacher ratio, primary
 
++ Pump price for diesel fuel (US$ per liter)
+
++ Pump price for gasoline (US$ per liter)
+
++ Plant species (higher), threatened
+
++ Private credit bureau coverage (% of adults)
+
++ Public credit registry coverage (% of adults)
+
++ Poverty gap at $2 a day (PPP) (%)
+
++ Poverty gap at national poverty lines (%)
+
++ Rural poverty gap at national poverty lines (%)
+
++ Real interest rate (%)
+
 + Ratio of female to male primary enrollment (%)
 
 + Ratio of female to male secondary enrollment (%)
@@ -192,6 +258,17 @@ From the vast indicators provided by the World Bank the following indicators wer
 + Ratio of female to male tertiary enrollment (%)
 
 + Ratio of girls to boys in primary and secondary education (%)
+
++ Revenue, excluding grants (% of GDP)
+
++ Ratio of girls to boys in primary and secondary education (%)
+
++ Rural population
+
+
++ Secondary income, other sectors, payments (BoP, current US$)
+
++ Services, etc., value added (% of GDP)
 
 + School enrollment, preprimary (% gross)
 
@@ -205,6 +282,22 @@ From the vast indicators provided by the World Bank the following indicators wer
 
 + School enrollment, tertiary (% gross)
 
++ S&P Global Equity Indices (annual % change)
+
++ Strength of legal rights index (0=weak to 12=strong)
+
++ Tax payments (number) 
+
++ Total tax rate (% of commercial profits)
+
++ Total debt service (% of exports of goods, services and primary income)
+
++ Total reserves (includes gold, current US$)
+
++ Trade in services (% of GDP) 
+
++ Total Population (in number of people)
+
 + Trained teachers in primary education (% of total teachers)
 
 + Unemployment, female (% of female labor force) (modeled ILO estimate)
@@ -213,50 +306,31 @@ From the vast indicators provided by the World Bank the following indicators wer
 
 + Unemployment, total (% of total labor force) (modeled ILO estimate)
 
-+ Alternative and nuclear energy (% of total energy use)
++ Urban population
 
-+ Combustible renewables and waste (% of total energy)
++ Urban population (% of total)
 
-+ Energy imports, net (% of energy use)
++ Urban poverty gap at national poverty lines (%)
 
-+ Energy use (kg of oil equivalent per capita)
++ Vulnerable employment, total (% of total employment)
 
-+ Fossil fuel energy consumption (% of total)
 
-+ GDP per unit of energy use (constant 2011 PPP $ per kg of oil equivalent)
 
-+ Pump price for diesel fuel (US$ per liter)
 
-+ Pump price for gasoline (US$ per liter)
 
-+ Fish species, threatened
 
-+ Mammal species, threatened
 
-+ Marine protected areas (% of territorial waters)
 
-+ Plant species (higher), threatened
 
-+ Claims on central government (annual growth as % of broad money)
 
-+ Claims on other sectors of the domestic economy (annual growth as % of broad money)
 
-+ Deposit interest rate (%)
 
-+ Depth of credit information index (0=low to 8=high)
 
-+ Lending interest rate (%)
 
-+ Money and quasi money growth (annual %)
++ Scientific and technical journal articles
 
-+ Private credit bureau coverage (% of adults)
++ Technicians in R&D (per million people)
 
-+ Public credit registry coverage (% of adults)
++ Refugee population by country or territory of asylum
 
-+ Real interest rate (%)
-
-+ S&P Global Equity Indices (annual % change)
-
-+ Strength of legal rights index (0=weak to 12=strong)
-
-+ 
++ Refugee population by country or territory of origin
