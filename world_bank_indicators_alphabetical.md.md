@@ -114,111 +114,111 @@
 
 + [Health expenditure, public (% of total health expenditure)](http://data.worldbank.org/indicator/SH.XPD.PUBL)
 
-+ Health expenditure, total (% of GDP)
++ [Health expenditure, total (% of GDP)](http://data.worldbank.org/indicator/SH.XPD.TOTL.ZS)
 
 #I
 
-+ Improved sanitation facilities (% of population with access)
++ [Improved sanitation facilities (% of population with access)](http://data.worldbank.org/indicator/SH.STA.ACSN)
 
-+ Improved water source, rural (% of rural population with access)
++ [Improved water source, rural (% of rural population with access)](http://data.worldbank.org/indicator/SH.H2O.SAFE.RU.ZS)
 
-+ Improved water source, urban (% of urban population with access)
++ [Improved water source, urban (% of urban population with access)](http://data.worldbank.org/indicator/SH.H2O.SAFE.UR.ZS)
 
-+ Import value index (2000 = 100)
++ [Import value index (2000 = 100)](http://data.worldbank.org/indicator/TM.VAL.MRCH.XD.WD)
 
-+ Income share held by fourth 20%
++ [Income share held by fourth 20%](http://data.worldbank.org/indicator/SI.DST.04TH.20)
 
-+ Income share held by highest 10%
++ [Income share held by highest 10%](http://data.worldbank.org/indicator/SI.DST.10TH.10)
 
-+ Income share held by highest 20%
++ [Income share held by highest 20%](http://data.worldbank.org/indicator/SI.DST.05TH.20)
 
-+ Income share held by lowest 10%
++ [Income share held by lowest 10%](http://data.worldbank.org/indicator/SI.DST.FRST.10)
 
-+ Income share held by lowest 20%
++ [Income share held by lowest 20%](http://data.worldbank.org/indicator/SI.DST.FRST.20)
 
-+ Income share held by second 20%
++ [Income share held by second 20%](http://data.worldbank.org/indicator/SI.DST.02ND.20)
 
-+ Income share held by third 20%
++ [Income share held by third 20%](http://data.worldbank.org/indicator/SI.DST.03RD.20)
 
-+ Industry, value added (% of GDP)
++ [Industry, value added (% of GDP)](http://data.worldbank.org/indicator/NV.IND.TOTL.ZS)
 
-+ Inflation, consumer prices (annual %)
++ [Inflation, consumer prices (annual %)](http://data.worldbank.org/indicator/FP.CPI.TOTL.ZG)
 
-+ Inflation, GDP deflator (annual %)
++ [Inflation, GDP deflator (annual %)](http://data.worldbank.org/indicator/NY.GDP.DEFL.KD.ZG)
 
-+ Informal payments to public officials (% of firms)
++ [Informal payments to public officials (% of firms)](http://data.worldbank.org/indicator/IC.FRM.CORR.ZS)
 
-+ Internationally-recognized quality certification (% of firms)
++ [Internationally-recognized quality certification (% of firms)](http://data.worldbank.org/indicator/IC.FRM.ISOC.ZS)
 
-+ Investment in energy with private participation (current US$)
++ [Investment in energy with private participation (current US$)](http://data.worldbank.org/indicator/IE.PPI.ENGY.CD)
 
-+ Investment in telecoms with private participation (current US$)
++ [Investment in telecoms with private participation (current US$)](http://data.worldbank.org/indicator/IE.PPI.TELE.CD)
 
-+ Investment in transport with private participation (current US$)
++ [Investment in transport with private participation (current US$)](http://data.worldbank.org/indicator/IE.PPI.TRAN.CD)
 
-+ Investment in water and sanitation with private participation (current US$)
++ [Investment in water and sanitation with private participation (current US$)](http://data.worldbank.org/indicator/IE.PPI.WATR.CD)
 
 #L
 
-+ Labor force, total
++ [Labor force, total](http://data.worldbank.org/indicator/SL.TLF.TOTL.IN)
 
-+ Land area (sq. km)
++ [Land area (sq. km)](http://data.worldbank.org/indicator/AG.LND.TOTL.K2)
 
-+ Lending interest rate (%)
++ [Lending interest rate (%)](http://data.worldbank.org/indicator/FR.INR.LEND)
 
-+ Life expectancy at birth, female (years)
++ [Life expectancy at birth, female (years)](http://data.worldbank.org/indicator/SP.DYN.LE00.FE.IN)
 
-+ Life expectancy at birth, male (years)
++ [Life expectancy at birth, male (years)](http://data.worldbank.org/indicator/SP.DYN.LE00.MA.IN)
 
-+ Literacy rate, adult total (% of people ages 15 and above)
++ [Literacy rate, adult total (% of people ages 15 and above)](http://data.worldbank.org/indicator/SE.ADT.LITR.ZS)
 
-+ Literacy rate, youth female (% of females ages 15-24)
++ [Literacy rate, youth female (% of females ages 15-24)](http://data.worldbank.org/indicator/SE.ADT.1524.LT.FE.ZS)
 
-+ Literacy rate, youth male (% of males ages 15-24)
++ [Literacy rate, youth male (% of males ages 15-24)](http://data.worldbank.org/indicator/SE.ADT.1524.LT.MA.ZS)
 
-+ Literacy rate, youth total (% of people ages 15-24)
++ [Literacy rate, youth total (% of people ages 15-24)](http://data.worldbank.org/indicator/SE.ADT.1524.LT.ZS)
 
-+ Long-term unemployment, female (% of female unemployment)
++ [Long-term unemployment, female (% of female unemployment)](http://data.worldbank.org/indicator/SL.UEM.LTRM.FE.ZS)
 
-+ Long-term unemployment, male (% of male unemployment)
++ [Long-term unemployment, male (% of male unemployment)](http://data.worldbank.org/indicator/SL.UEM.LTRM.MA.ZS)
 
 #M
 
-+ Mammal species, threatened
++ [Mammal species, threatened](http://data.worldbank.org/indicator/EN.MAM.THRD.NO)
 
-+ Marine protected areas (% of territorial waters)
++ [Marine protected areas (% of territorial waters)](http://data.worldbank.org/indicator/ER.MRN.PTMR.ZS)
 
-+ Methane emissions (kt of CO2 equivalent)
++ [Methane emissions (kt of CO2 equivalent)](http://data.worldbank.org/indicator/EN.ATM.METH.KT.CE)
 
-+ Military expenditure (% of central government expenditure)
++ [Military expenditure (% of central government expenditure)](http://data.worldbank.org/indicator/MS.MIL.XPND.ZS)
 
-+ Military expenditure (% of GDP)
++ [Military expenditure (% of GDP)](http://data.worldbank.org/indicator/MS.MIL.XPND.GD.ZS)
 
-+ Mobile cellular subscriptions (per 100 people)
++ [Mobile cellular subscriptions (per 100 people)](http://data.worldbank.org/indicator/IT.CEL.SETS.P2)
 
-+ Money and quasi money growth (annual %)
++ [Money and quasi money growth (annual %)](http://data.worldbank.org/indicator/FM.LBL.MQMY.ZG)
 
 #N
 
-+ Net migration
++ [Net migration](http://data.worldbank.org/indicator/SM.POP.NETM)
 
-+ Net ODA received (% of GNI)
++ [Net ODA received (% of GNI)](http://data.worldbank.org/indicator/DT.ODA.ODAT.GN.ZS)
 
-+ Net ODA received per capita (current US$)
++ [Net ODA received per capita (current US$)](http://data.worldbank.org/indicator/DT.ODA.ODAT.PC.ZS)
 
-+ Net official development assistance and official aid received (current US$)
++ [Net official development assistance and official aid received (current US$)](http://data.worldbank.org/indicator/DT.ODA.ALLD.CD)
 
-+ Net official development assistance received (current US$)
++ [Net official development assistance received (current US$)](http://data.worldbank.org/indicator/DT.ODA.ODAT.CD)
 
-+ New businesses registered (number)
++ [New businesses registered (number)](http://data.worldbank.org/indicator/IC.BUS.NREG)
 
-+ Nitrous oxide emissions (thousand metric tons of CO2 equivalent)
++ [Nitrous oxide emissions (thousand metric tons of CO2 equivalent)](http://data.worldbank.org/indicator/EN.ATM.NOXE.KT.CE)
 
 #O
 
-+ Out-of-pocket health expenditure (% of private expenditure on health)
++ [Out-of-pocket health expenditure (% of private expenditure on health)](http://data.worldbank.org/indicator/SH.XPD.OOPC.ZS)
 
-+ Other greenhouse gas emissions, HFC, PFC and SF6 (thousand metric tons of CO2 equivalent)
++ [Other greenhouse gas emissions, HFC, PFC and SF6 (thousand metric tons of CO2 equivalent)](http://data.worldbank.org/indicator/EN.ATM.GHGO.KT.CE)
 
 #P
 
