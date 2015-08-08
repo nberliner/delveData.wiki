@@ -4,115 +4,115 @@
 
 #A
 
-+ Access to electricity (% of population)
++ [Access to electricity (% of population)](http://data.worldbank.org/indicator/EG.ELC.ACCS.ZS)
 
-+ Agricultural land (% of land area)
++ [Agricultural land (% of land area)](http://data.worldbank.org/indicator/AG.LND.AGRI.ZS)
 
-+ Agriculture, value added (% of GDP)
++ [Agriculture, value added (% of GDP)](http://data.worldbank.org/indicator/NV.AGR.TOTL.ZS)
 
-+ Alternative and nuclear energy (% of total energy use)
++ [Alternative and nuclear energy (% of total energy use)](http://data.worldbank.org/indicator/EG.USE.COMM.CL.ZS)
 
-+ Annual freshwater withdrawals, total (billion cubic meters)
++ [Annual freshwater withdrawals, total (billion cubic meters)](http://data.worldbank.org/indicator/ER.H2O.FWTL.K3)
 
-+ Arable land (% of land area)
++ [Arable land (% of land area)](http://data.worldbank.org/indicator/AG.LND.ARBL.ZS)
 
 #C
 
-+ Cash surplus/deficit (% of GDP)
++ [Cash surplus/deficit (% of GDP)](http://data.worldbank.org/indicator/GC.BAL.CASH.GD.ZS)
 
-+ Central government debt, total (% of GDP)
++ [Central government debt, total (% of GDP)](http://data.worldbank.org/indicator/GC.DOD.TOTL.GD.ZS)
 
-+ Children in employment, female (% of female children ages 7-14)
++ [Children in employment, female (% of female children ages 7-14)](http://data.worldbank.org/indicator/SL.TLF.0714.FE.ZS)
 
-+ Children in employment, male (% of male children ages 7-14)
++ [Children in employment, male (% of male children ages 7-14)](http://data.worldbank.org/indicator/SL.TLF.0714.MA.ZS)
 
-+ Children out of school, primary, female
++ [Children out of school, primary, female](http://data.worldbank.org/indicator/SE.PRM.UNER.FE)
 
-+ Children out of school, primary, male
++ [Children out of school, primary, male](http://data.worldbank.org/indicator/SE.PRM.UNER.MA)
 
-+ Claims on central government (annual growth as % of broad money)
++ [Claims on central government (annual growth as % of broad money)](http://data.worldbank.org/indicator/FM.AST.CGOV.ZG.M3)
 
-+ Claims on other sectors of the domestic economy (annual growth as % of broad money)
++ [Claims on other sectors of the domestic economy (annual growth as % of broad money)](http://data.worldbank.org/indicator/FM.AST.DOMO.ZG.M3)
 
-+ Combustible renewables and waste (% of total energy)
++ [Combustible renewables and waste (% of total energy)](http://data.worldbank.org/indicator/EG.USE.CRNW.ZS)
 
-+ CO2 emissions (metric tons per capita)
++ [CO2 emissions (metric tons per capita)](http://data.worldbank.org/indicator/EN.ATM.CO2E.PC)
 
-+ CO2 emissions (kt)
++ [CO2 emissions (kt)](http://data.worldbank.org/indicator/EN.ATM.CO2E.KT)
 
-+ Current account balance (BoP, current US$)
++ [Current account balance (BoP, current US$)](http://data.worldbank.org/indicator/BN.CAB.XOKA.CD)
 
 #D
 
-+ Deposit interest rate (%)
++ [Deposit interest rate (%)](http://data.worldbank.org/indicator/FR.INR.DPST)
 
-+ Depth of credit information index (0=low to 8=high)
++ [Depth of credit information index (0=low to 8=high)](http://data.worldbank.org/indicator/IC.CRD.INFO.XQ)
 
-+ Domestic credit to private sector (% of GDP)
++ [Domestic credit to private sector (% of GDP)](http://data.worldbank.org/indicator/FS.AST.PRVT.GD.ZS)
 
 #E
 
-+ Ease of doing business index (1=most business-friendly regulations)
++ [Ease of doing business index (1=most business-friendly regulations)](http://data.worldbank.org/indicator/IC.BUS.EASE.XQ)
 
-+ Electric power consumption (kWh per capita)
++ [Electric power consumption (kWh per capita)](http://data.worldbank.org/indicator/EG.USE.ELEC.KH.PC)
 
-+ Employment in agriculture (% of total employment)
++ [Employment in agriculture (% of total employment)](http://data.worldbank.org/indicator/SL.AGR.EMPL.ZS)
 
-+ Energy imports, net (% of energy use)
++ [Energy imports, net (% of energy use)](http://data.worldbank.org/indicator/EG.IMP.CONS.ZS)
 
-+ Energy use (kg of oil equivalent per capita)
++ [Energy use (kg of oil equivalent per capita)](http://data.worldbank.org/indicator/EG.USE.PCAP.KG.OE)
 
-+ Expense (% of GDP)
++ [Expense (% of GDP)](http://data.worldbank.org/indicator/GC.XPN.TOTL.GD.ZS)
 
-+ Exports of goods and services (% of GDP)
++ [Exports of goods and services (% of GDP)](Exports of goods and services (% of GDP) )
 
-+ External debt stocks, total (DOD, current US$)
++ [External debt stocks, total (DOD, current US$)](http://data.worldbank.org/indicator/DT.DOD.DECT.CD)
 
 #F
 
-+ Fertilizer consumption (kilograms per hectare of arable land)
++ [Fertilizer consumption (kilograms per hectare of arable land)](http://data.worldbank.org/indicator/AG.CON.FERT.ZS)
 
-+ Fish species, threatened
++ [Fish species, threatened](http://data.worldbank.org/indicator/EN.FSH.THRD.NO)
 
-+ Foreign direct investment, net inflows (BoP, current US$)
++ [Foreign direct investment, net inflows (BoP, current US$)](http://data.worldbank.org/indicator/BX.KLT.DINV.CD.WD)
 
-+ Forest area (% of land area)
++ [Forest area (% of land area)](http://data.worldbank.org/indicator/AG.LND.FRST.ZS)
 
-+ Forest area (sq. km)
++ [Forest area (sq. km)](http://data.worldbank.org/indicator/AG.LND.FRST.K2)
 
-+ Fossil fuel energy consumption (% of total)
++ [Fossil fuel energy consumption (% of total)](http://data.worldbank.org/indicator/EG.USE.COMM.FO.ZS)
 
 #G
 
-+ GDP per unit of energy use (constant 2011 PPP $ per kg of oil equivalent)
++ [GDP per unit of energy use (constant 2011 PPP $ per kg of oil equivalent)](http://data.worldbank.org/indicator/EG.GDP.PUSE.KO.PP.KD)
 
-+ GDP (current US$)
++ [GDP (current US$)](http://data.worldbank.org/indicator/NY.GDP.MKTP.CD)
 
-+ GNI per capita, Atlas method (current US$)
++ [GNI per capita, Atlas method (current US$)](http://data.worldbank.org/indicator/NY.GNP.PCAP.CD)
 
-+ Government expenditure on education, total (% of GDP)
++ [Government expenditure on education, total (% of GDP)](http://data.worldbank.org/indicator/SE.XPD.TOTL.GD.ZS)
 
-+ Government expenditure on education, total (% of government expenditure)
++ [Government expenditure on education, total (% of government expenditure)](http://data.worldbank.org/indicator/SE.XPD.TOTL.GB.ZS)
 
-+ Government expenditure per student, primary (% of GDP per capita)
++ [Government expenditure per student, primary (% of GDP per capita)](http://data.worldbank.org/indicator/SE.XPD.PRIM.PC.ZS)
 
-+ Government expenditure per student, secondary (% of GDP per capita)
++ [Government expenditure per student, secondary (% of GDP per capita)](http://data.worldbank.org/indicator/SE.XPD.SECO.PC.ZS)
 
-+ Government expenditure per student, tertiary (% of GDP per capita)
++ [Government expenditure per student, tertiary (% of GDP per capita)](http://data.worldbank.org/indicator/SE.XPD.TERT.PC.ZS)
 
-+ Gross capital formation (% of GDP)
++ [Gross capital formation (% of GDP)](http://data.worldbank.org/indicator/NE.GDI.TOTL.ZS)
 
-+ Gross intake ratio in first grade of primary education, female (% of relevant age group)
++ [Gross intake ratio in first grade of primary education, female (% of relevant age group)](http://data.worldbank.org/indicator/SE.PRM.GINT.FE.ZS)
 
-+ Gross intake ratio in first grade of primary education, male (% of relevant age group)
++ [Gross intake ratio in first grade of primary education, male (% of relevant age group)](http://data.worldbank.org/indicator/SE.PRM.GINT.MA.ZS)
 
-+ Gross savings (% of GDP)
++ [Gross savings (% of GDP)](http://data.worldbank.org/indicator/NY.GNS.ICTR.ZS)
 
 #H
 
-+ Health expenditure per capita (current US$)
++ [Health expenditure per capita (current US$)](http://data.worldbank.org/indicator/SH.XPD.PCAP)
 
-+ Health expenditure, public (% of total health expenditure)
++ [Health expenditure, public (% of total health expenditure)](http://data.worldbank.org/indicator/SH.XPD.PUBL)
 
 + Health expenditure, total (% of GDP)
 
