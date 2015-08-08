@@ -222,73 +222,73 @@
 
 #P
 
-+ Percentage of Population in Rural Areas (in % of Total Population)
++ [Percentage of Population in Rural Areas (in % of Total Population)](http://data.worldbank.org/indicator/SP.RUR.TOTL.ZS)
 
-+ Permanent cropland (% of land area)
++ [Permanent cropland (% of land area)](http://data.worldbank.org/indicator/AG.LND.CROP.ZS)
 
-+ Persistence to last grade of primary, female (% of cohort)
++ [Persistence to last grade of primary, female (% of cohort)](http://data.worldbank.org/indicator/SE.PRM.PRSL.FE.ZS)
 
-+ Persistence to last grade of primary, male (% of cohort)
++ [Persistence to last grade of primary, male (% of cohort)](http://data.worldbank.org/indicator/SE.PRM.PRSL.MA.ZS)
 
-+ Personal remittances, received (current US$)
++ [Personal remittances, received (current US$)](http://data.worldbank.org/indicator/BX.TRF.PWKR.CD.DT)
 
-+ Plant species (higher), threatened
++ [Plant species (higher), threatened](http://data.worldbank.org/indicator/EN.HPT.THRD.NO)
 
-+ Population ages 0-14 (% of total)
++ [Population ages 0-14 (% of total)](http://data.worldbank.org/indicator/SP.POP.0014.TO.ZS)
 
-+ Population ages 15-64 (% of total)
++ [Population ages 15-64 (% of total)](http://data.worldbank.org/indicator/SP.POP.1564.TO.ZS)
 
-+ Population, female (% of total)
++ [Population, female (% of total)](http://data.worldbank.org/indicator/SP.POP.TOTL.FE.ZS)
 
-+ Population growth (annual %) 
++ [Population growth (annual %)](http://data.worldbank.org/indicator/SP.POP.GROW)
 
-+ Population in urban agglomerations of more than 1 million (% of total population)
++ [Population in urban agglomerations of more than 1 million (% of total population)](http://data.worldbank.org/indicator/EN.URB.MCTY.TL.ZS)
 
-+ Poverty gap at $2 a day (PPP) (%)
++ [Poverty gap at $2 a day (PPP) (%)](http://data.worldbank.org/indicator/SI.POV.GAP2)
 
-+ Poverty gap at national poverty lines (%)
++ [Poverty gap at national poverty lines (%)](http://data.worldbank.org/indicator/SI.POV.NAGP)
 
-+ Poverty headcount ratio at $1.25 a day (PPP) (% of population) 
++ [Poverty headcount ratio at $1.25 a day (PPP) (% of population)](http://data.worldbank.org/indicator/SI.POV.DDAY)
 
-+ Primary completion rate, total (% of relevant age group)
++ [Primary completion rate, total (% of relevant age group)](http://data.worldbank.org/indicator/SE.PRM.CMPT.ZS)
 
-+ Private credit bureau coverage (% of adults)
++ [Private credit bureau coverage (% of adults)](http://data.worldbank.org/indicator/IC.CRD.PRVT.ZS)
 
-+ Progression to secondary school, female (%)
++ [Progression to secondary school, female (%)](http://data.worldbank.org/indicator/SE.SEC.PROG.FE.ZS)
 
-+ Progression to secondary school, male (%)
++ [Progression to secondary school, male (%)](http://data.worldbank.org/indicator/SE.SEC.PROG.MA.ZS)
 
-+ Proportion of seats held by women in national parliaments (%)
++ [Proportion of seats held by women in national parliaments (%)](http://data.worldbank.org/indicator/SG.GEN.PARL.ZS)
 
-+ Public credit registry coverage (% of adults)
++ [Public credit registry coverage (% of adults)](http://data.worldbank.org/indicator/IC.CRD.PUBL.ZS)
 
-+ Pupil-teacher ratio, primary
++ [Pupil-teacher ratio, primary](http://data.worldbank.org/indicator/SE.PRM.ENRL.TC.ZS)
 
-+ Pump price for diesel fuel (US$ per liter)
++ [Pump price for diesel fuel (US$ per liter)](http://data.worldbank.org/indicator/EP.PMP.DESL.CD)
 
-+ Pump price for gasoline (US$ per liter)
++ [Pump price for gasoline (US$ per liter)](http://data.worldbank.org/indicator/EP.PMP.SGAS.CD)
 
 #R
 
-+ Ratio of female to male primary enrollment (%)
++ [Ratio of female to male primary enrollment (%)](http://data.worldbank.org/indicator/SE.ENR.PRIM.FM.ZS)
 
-+ Ratio of female to male secondary enrollment (%)
++ [Ratio of female to male secondary enrollment (%)](http://data.worldbank.org/indicator/SE.ENR.SECO.FM.ZS)
 
-+ Ratio of female to male tertiary enrollment (%)
++ [Ratio of female to male tertiary enrollment (%)](http://data.worldbank.org/indicator/SE.ENR.TERT.FM.ZS)
 
-+ Ratio of girls to boys in primary and secondary education (%)
++ [Ratio of girls to boys in primary and secondary education (%)](http://data.worldbank.org/indicator/SE.ENR.PRSC.FM.ZS)
 
-+ Real interest rate (%)
++ [Real interest rate (%)](http://data.worldbank.org/indicator/FR.INR.RINR)
 
-+ Refugee population by country or territory of asylum
++ [Refugee population by country or territory of asylum](http://data.worldbank.org/indicator/SM.POP.REFG)
 
-+ Refugee population by country or territory of origin
++ [Refugee population by country or territory of origin](http://data.worldbank.org/indicator/SM.POP.REFG.OR)
 
-+ Revenue, excluding grants (% of GDP)
++ [Revenue, excluding grants (% of GDP)](http://data.worldbank.org/indicator/GC.REV.XGRT.GD.ZS)
 
-+ Rural population
++ [Rural population](http://data.worldbank.org/indicator/SP.RUR.TOTL)
 
-+ Rural poverty gap at national poverty lines (%)
++ [Rural poverty gap at national poverty lines (%)](http://data.worldbank.org/indicator/SI.POV.RUGP)
 
 #S
 
