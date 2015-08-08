@@ -1,7 +1,7 @@
 # World Bank Open Data Indicators
 
 The [World Bank Open Data](http://data.worldbank.org/) portal provides a rich repository of data partly available for free use (please see [here](http://data.worldbank.org/restricted-data) for restrictions).
-From the vast indicators provided by the World Bank the following indicators were selected:
+From the vast indicators provided by the World Bank the following indicators were selected (also available in [alphabetical order](world_bank_indicators_alphabetical.md)):
 
 ----
 #A
