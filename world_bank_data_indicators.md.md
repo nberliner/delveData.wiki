@@ -12,10 +12,6 @@ From the vast indicators provided by the World Bank the following indicators wer
 
 + [Combustible renewables and waste (% of total energy)](http://data.worldbank.org/indicator/EG.USE.CRNW.ZS)
 
-+ [CO2 emissions (metric tons per capita)](http://data.worldbank.org/indicator/EN.ATM.CO2E.PC)
-
-+ [CO2 emissions (kt)](http://data.worldbank.org/indicator/EN.ATM.CO2E.KT)
-
 + [Electric power consumption (kWh per capita)](http://data.worldbank.org/indicator/EG.USE.ELEC.KH.PC)
 
 + [Energy imports, net (% of energy use)](http://data.worldbank.org/indicator/EG.IMP.CONS.ZS)
@@ -24,15 +20,23 @@ From the vast indicators provided by the World Bank the following indicators wer
 
 + [Fossil fuel energy consumption (% of total)](http://data.worldbank.org/indicator/EG.USE.COMM.FO.ZS)
 
++ [Pump price for diesel fuel (US$ per liter)](http://data.worldbank.org/indicator/EP.PMP.DESL.CD)
+
++ [Pump price for gasoline (US$ per liter)](http://data.worldbank.org/indicator/EP.PMP.SGAS.CD)
+
+
+
+## Emissions
+
++ [CO2 emissions (metric tons per capita)](http://data.worldbank.org/indicator/EN.ATM.CO2E.PC)
+
++ [CO2 emissions (kt)](http://data.worldbank.org/indicator/EN.ATM.CO2E.KT)
+
 + [Methane emissions (kt of CO2 equivalent)](http://data.worldbank.org/indicator/EN.ATM.METH.KT.CE)
 
 + [Nitrous oxide emissions (thousand metric tons of CO2 equivalent)](http://data.worldbank.org/indicator/EN.ATM.NOXE.KT.CE)
 
 + [Other greenhouse gas emissions, HFC, PFC and SF6 (thousand metric tons of CO2 equivalent)](http://data.worldbank.org/indicator/EN.ATM.GHGO.KT.CE)
-
-+ [Pump price for diesel fuel (US$ per liter)](http://data.worldbank.org/indicator/EP.PMP.DESL.CD)
-
-+ [Pump price for gasoline (US$ per liter)](http://data.worldbank.org/indicator/EP.PMP.SGAS.CD)
 
 
 
