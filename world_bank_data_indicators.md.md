@@ -4,60 +4,39 @@ The [World Bank Open Data](http://data.worldbank.org/) portal provides a rich re
 From the vast indicators provided by the World Bank the following indicators were selected (also available in [alphabetical order](world_bank_indicators_alphabetical.md)):
 
 ----
-## Energy
+## Development and Society
 
-+ [Access to electricity (% of population)](http://data.worldbank.org/indicator/EG.ELC.ACCS.ZS)
++ [Informal payments to public officials (% of firms)](http://data.worldbank.org/indicator/IC.FRM.CORR.ZS)
 
-+ [Alternative and nuclear energy (% of total energy use)](http://data.worldbank.org/indicator/EG.USE.COMM.CL.ZS)
++ [Investment in energy with private participation (current US$)](http://data.worldbank.org/indicator/IE.PPI.ENGY.CD)
 
-+ [Combustible renewables and waste (% of total energy)](http://data.worldbank.org/indicator/EG.USE.CRNW.ZS)
++ [Investment in telecoms with private participation (current US$)](http://data.worldbank.org/indicator/IE.PPI.TELE.CD)
 
-+ [Electric power consumption (kWh per capita)](http://data.worldbank.org/indicator/EG.USE.ELEC.KH.PC)
++ [Investment in transport with private participation (current US$)](http://data.worldbank.org/indicator/IE.PPI.TRAN.CD)
 
-+ [Energy imports, net (% of energy use)](http://data.worldbank.org/indicator/EG.IMP.CONS.ZS)
++ [Investment in water and sanitation with private participation (current US$)](http://data.worldbank.org/indicator/IE.PPI.WATR.CD)
 
-+ [Energy use (kg of oil equivalent per capita)](http://data.worldbank.org/indicator/EG.USE.PCAP.KG.OE)
++ [Life expectancy at birth, female (years)](http://data.worldbank.org/indicator/SP.DYN.LE00.FE.IN)
 
-+ [Fossil fuel energy consumption (% of total)](http://data.worldbank.org/indicator/EG.USE.COMM.FO.ZS)
++ [Life expectancy at birth, male (years)](http://data.worldbank.org/indicator/SP.DYN.LE00.MA.IN)
 
-+ [Pump price for diesel fuel (US$ per liter)](http://data.worldbank.org/indicator/EP.PMP.DESL.CD)
++ [Literacy rate, adult total (% of people ages 15 and above)](http://data.worldbank.org/indicator/SE.ADT.LITR.ZS)
 
-+ [Pump price for gasoline (US$ per liter)](http://data.worldbank.org/indicator/EP.PMP.SGAS.CD)
++ [Literacy rate, youth female (% of females ages 15-24)](http://data.worldbank.org/indicator/SE.ADT.1524.LT.FE.ZS)
 
++ [Literacy rate, youth male (% of males ages 15-24)](http://data.worldbank.org/indicator/SE.ADT.1524.LT.MA.ZS)
 
++ [Literacy rate, youth total (% of people ages 15-24)](http://data.worldbank.org/indicator/SE.ADT.1524.LT.ZS)
 
-## Emissions
++ [Mobile cellular subscriptions (per 100 people)](http://data.worldbank.org/indicator/IT.CEL.SETS.P2)
 
-+ [CO2 emissions (metric tons per capita)](http://data.worldbank.org/indicator/EN.ATM.CO2E.PC)
++ [Poverty gap at $2 a day (PPP) (%)](http://data.worldbank.org/indicator/SI.POV.GAP2)
 
-+ [CO2 emissions (kt)](http://data.worldbank.org/indicator/EN.ATM.CO2E.KT)
++ [Poverty gap at national poverty lines (%)](http://data.worldbank.org/indicator/SI.POV.NAGP)
 
-+ [Methane emissions (kt of CO2 equivalent)](http://data.worldbank.org/indicator/EN.ATM.METH.KT.CE)
++ [Poverty headcount ratio at $1.25 a day (PPP) (% of population)](http://data.worldbank.org/indicator/SI.POV.DDAY)
 
-+ [Nitrous oxide emissions (thousand metric tons of CO2 equivalent)](http://data.worldbank.org/indicator/EN.ATM.NOXE.KT.CE)
-
-+ [Other greenhouse gas emissions, HFC, PFC and SF6 (thousand metric tons of CO2 equivalent)](http://data.worldbank.org/indicator/EN.ATM.GHGO.KT.CE)
-
-
-
-
-## Land use
-
-+ [Agricultural land (% of land area)](http://data.worldbank.org/indicator/AG.LND.AGRI.ZS)
-
-+ [Agriculture, value added (% of GDP)](http://data.worldbank.org/indicator/NV.AGR.TOTL.ZS)
-
-+ [Annual freshwater withdrawals, total (billion cubic meters)](http://data.worldbank.org/indicator/ER.H2O.FWTL.K3)
-
-+ [Arable land (% of land area)](http://data.worldbank.org/indicator/AG.LND.ARBL.ZS)
-
-+ [Employment in agriculture (% of total employment)](http://data.worldbank.org/indicator/SL.AGR.EMPL.ZS)
-
-+ [Fertilizer consumption (kilograms per hectare of arable land)](http://data.worldbank.org/indicator/AG.CON.FERT.ZS)
-
-+ [Land area (sq. km)](http://data.worldbank.org/indicator/AG.LND.TOTL.K2)
-
-+ [Permanent cropland (% of land area)](http://data.worldbank.org/indicator/AG.LND.CROP.ZS)
++ [Proportion of seats held by women in national parliaments (%)](http://data.worldbank.org/indicator/SG.GEN.PARL.ZS)
 
 
 
@@ -76,25 +55,6 @@ From the vast indicators provided by the World Bank the following indicators wer
 
 + [Plant species (higher), threatened](http://data.worldbank.org/indicator/EN.HPT.THRD.NO)
 
-
-
-## Government expenditure
-
-+ [Expense (% of GDP)](http://data.worldbank.org/indicator/GC.XPN.TOTL.GD.ZS)
-
-+ [Government expenditure on education, total (% of GDP)](http://data.worldbank.org/indicator/SE.XPD.TOTL.GD.ZS)
-
-+ [Government expenditure on education, total (% of government expenditure)](http://data.worldbank.org/indicator/SE.XPD.TOTL.GB.ZS)
-
-+ [Government expenditure per student, primary (% of GDP per capita)](http://data.worldbank.org/indicator/SE.XPD.PRIM.PC.ZS)
-
-+ [Government expenditure per student, secondary (% of GDP per capita)](http://data.worldbank.org/indicator/SE.XPD.SECO.PC.ZS)
-
-+ [Government expenditure per student, tertiary (% of GDP per capita)](http://data.worldbank.org/indicator/SE.XPD.TERT.PC.ZS)
-
-+ [Military expenditure (% of central government expenditure)](http://data.worldbank.org/indicator/MS.MIL.XPND.ZS)
-
-+ [Military expenditure (% of GDP)](http://data.worldbank.org/indicator/MS.MIL.XPND.GD.ZS)
 
 
 ## Economy
@@ -219,6 +179,7 @@ From the vast indicators provided by the World Bank the following indicators wer
 
 
 
+
 ## Education
 
 + [Children out of school, primary, female](http://data.worldbank.org/indicator/SE.PRM.UNER.FE)
@@ -270,6 +231,65 @@ From the vast indicators provided by the World Bank the following indicators wer
 
 
 
+
+
+## Emissions
+
++ [CO2 emissions (metric tons per capita)](http://data.worldbank.org/indicator/EN.ATM.CO2E.PC)
+
++ [CO2 emissions (kt)](http://data.worldbank.org/indicator/EN.ATM.CO2E.KT)
+
++ [Methane emissions (kt of CO2 equivalent)](http://data.worldbank.org/indicator/EN.ATM.METH.KT.CE)
+
++ [Nitrous oxide emissions (thousand metric tons of CO2 equivalent)](http://data.worldbank.org/indicator/EN.ATM.NOXE.KT.CE)
+
++ [Other greenhouse gas emissions, HFC, PFC and SF6 (thousand metric tons of CO2 equivalent)](http://data.worldbank.org/indicator/EN.ATM.GHGO.KT.CE)
+
+
+
+
+## Energy
+
++ [Access to electricity (% of population)](http://data.worldbank.org/indicator/EG.ELC.ACCS.ZS)
+
++ [Alternative and nuclear energy (% of total energy use)](http://data.worldbank.org/indicator/EG.USE.COMM.CL.ZS)
+
++ [Combustible renewables and waste (% of total energy)](http://data.worldbank.org/indicator/EG.USE.CRNW.ZS)
+
++ [Electric power consumption (kWh per capita)](http://data.worldbank.org/indicator/EG.USE.ELEC.KH.PC)
+
++ [Energy imports, net (% of energy use)](http://data.worldbank.org/indicator/EG.IMP.CONS.ZS)
+
++ [Energy use (kg of oil equivalent per capita)](http://data.worldbank.org/indicator/EG.USE.PCAP.KG.OE)
+
++ [Fossil fuel energy consumption (% of total)](http://data.worldbank.org/indicator/EG.USE.COMM.FO.ZS)
+
++ [Pump price for diesel fuel (US$ per liter)](http://data.worldbank.org/indicator/EP.PMP.DESL.CD)
+
++ [Pump price for gasoline (US$ per liter)](http://data.worldbank.org/indicator/EP.PMP.SGAS.CD)
+
+
+## Government expenditure
+
++ [Expense (% of GDP)](http://data.worldbank.org/indicator/GC.XPN.TOTL.GD.ZS)
+
++ [Government expenditure on education, total (% of GDP)](http://data.worldbank.org/indicator/SE.XPD.TOTL.GD.ZS)
+
++ [Government expenditure on education, total (% of government expenditure)](http://data.worldbank.org/indicator/SE.XPD.TOTL.GB.ZS)
+
++ [Government expenditure per student, primary (% of GDP per capita)](http://data.worldbank.org/indicator/SE.XPD.PRIM.PC.ZS)
+
++ [Government expenditure per student, secondary (% of GDP per capita)](http://data.worldbank.org/indicator/SE.XPD.SECO.PC.ZS)
+
++ [Government expenditure per student, tertiary (% of GDP per capita)](http://data.worldbank.org/indicator/SE.XPD.TERT.PC.ZS)
+
++ [Military expenditure (% of central government expenditure)](http://data.worldbank.org/indicator/MS.MIL.XPND.ZS)
+
++ [Military expenditure (% of GDP)](http://data.worldbank.org/indicator/MS.MIL.XPND.GD.ZS)
+
+
+
+
 ## Health
 
 + [Health expenditure per capita (current US$)](http://data.worldbank.org/indicator/SH.XPD.PCAP)
@@ -287,39 +307,37 @@ From the vast indicators provided by the World Bank the following indicators wer
 + [Out-of-pocket health expenditure (% of private expenditure on health)](http://data.worldbank.org/indicator/SH.XPD.OOPC.ZS)
 
 
-## Development and Society
 
-+ [Informal payments to public officials (% of firms)](http://data.worldbank.org/indicator/IC.FRM.CORR.ZS)
+## International relations
 
-+ [Investment in energy with private participation (current US$)](http://data.worldbank.org/indicator/IE.PPI.ENGY.CD)
++ [Net ODA received (% of GNI)](http://data.worldbank.org/indicator/DT.ODA.ODAT.GN.ZS)
 
-+ [Investment in telecoms with private participation (current US$)](http://data.worldbank.org/indicator/IE.PPI.TELE.CD)
++ [Net ODA received per capita (current US$)](http://data.worldbank.org/indicator/DT.ODA.ODAT.PC.ZS)
 
-+ [Investment in transport with private participation (current US$)](http://data.worldbank.org/indicator/IE.PPI.TRAN.CD)
++ [Net official development assistance and official aid received (current US$)](http://data.worldbank.org/indicator/DT.ODA.ALLD.CD)
 
-+ [Investment in water and sanitation with private participation (current US$)](http://data.worldbank.org/indicator/IE.PPI.WATR.CD)
++ [Net official development assistance received (current US$)](http://data.worldbank.org/indicator/DT.ODA.ODAT.CD)
 
-+ [Life expectancy at birth, female (years)](http://data.worldbank.org/indicator/SP.DYN.LE00.FE.IN)
 
-+ [Life expectancy at birth, male (years)](http://data.worldbank.org/indicator/SP.DYN.LE00.MA.IN)
 
-+ [Literacy rate, adult total (% of people ages 15 and above)](http://data.worldbank.org/indicator/SE.ADT.LITR.ZS)
+## Land use
 
-+ [Literacy rate, youth female (% of females ages 15-24)](http://data.worldbank.org/indicator/SE.ADT.1524.LT.FE.ZS)
++ [Agricultural land (% of land area)](http://data.worldbank.org/indicator/AG.LND.AGRI.ZS)
 
-+ [Literacy rate, youth male (% of males ages 15-24)](http://data.worldbank.org/indicator/SE.ADT.1524.LT.MA.ZS)
++ [Agriculture, value added (% of GDP)](http://data.worldbank.org/indicator/NV.AGR.TOTL.ZS)
 
-+ [Literacy rate, youth total (% of people ages 15-24)](http://data.worldbank.org/indicator/SE.ADT.1524.LT.ZS)
++ [Annual freshwater withdrawals, total (billion cubic meters)](http://data.worldbank.org/indicator/ER.H2O.FWTL.K3)
 
-+ [Mobile cellular subscriptions (per 100 people)](http://data.worldbank.org/indicator/IT.CEL.SETS.P2)
++ [Arable land (% of land area)](http://data.worldbank.org/indicator/AG.LND.ARBL.ZS)
 
-+ [Poverty gap at $2 a day (PPP) (%)](http://data.worldbank.org/indicator/SI.POV.GAP2)
++ [Employment in agriculture (% of total employment)](http://data.worldbank.org/indicator/SL.AGR.EMPL.ZS)
 
-+ [Poverty gap at national poverty lines (%)](http://data.worldbank.org/indicator/SI.POV.NAGP)
++ [Fertilizer consumption (kilograms per hectare of arable land)](http://data.worldbank.org/indicator/AG.CON.FERT.ZS)
 
-+ [Poverty headcount ratio at $1.25 a day (PPP) (% of population)](http://data.worldbank.org/indicator/SI.POV.DDAY)
++ [Land area (sq. km)](http://data.worldbank.org/indicator/AG.LND.TOTL.K2)
 
-+ [Proportion of seats held by women in national parliaments (%)](http://data.worldbank.org/indicator/SG.GEN.PARL.ZS)
++ [Permanent cropland (% of land area)](http://data.worldbank.org/indicator/AG.LND.CROP.ZS)
+
 
 
 
@@ -355,16 +373,3 @@ From the vast indicators provided by the World Bank the following indicators wer
 + [Urban population (% of total)](http://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS)
 
 + [Urban poverty gap at national poverty lines (%)](http://data.worldbank.org/indicator/SI.POV.URGP)
-
-
-
-
-## International relations
-
-+ [Net ODA received (% of GNI)](http://data.worldbank.org/indicator/DT.ODA.ODAT.GN.ZS)
-
-+ [Net ODA received per capita (current US$)](http://data.worldbank.org/indicator/DT.ODA.ODAT.PC.ZS)
-
-+ [Net official development assistance and official aid received (current US$)](http://data.worldbank.org/indicator/DT.ODA.ALLD.CD)
-
-+ [Net official development assistance received (current US$)](http://data.worldbank.org/indicator/DT.ODA.ODAT.CD)
