@@ -287,7 +287,7 @@ From the vast indicators provided by the World Bank the following indicators wer
 + [Out-of-pocket health expenditure (% of private expenditure on health)](http://data.worldbank.org/indicator/SH.XPD.OOPC.ZS)
 
 
-## Development, Society and Government
+## Development and Society
 
 + [Informal payments to public officials (% of firms)](http://data.worldbank.org/indicator/IC.FRM.CORR.ZS)
 
@@ -313,6 +313,19 @@ From the vast indicators provided by the World Bank the following indicators wer
 
 + [Mobile cellular subscriptions (per 100 people)](http://data.worldbank.org/indicator/IT.CEL.SETS.P2)
 
++ [Poverty gap at $2 a day (PPP) (%)](http://data.worldbank.org/indicator/SI.POV.GAP2)
+
++ [Poverty gap at national poverty lines (%)](http://data.worldbank.org/indicator/SI.POV.NAGP)
+
++ [Poverty headcount ratio at $1.25 a day (PPP) (% of population)](http://data.worldbank.org/indicator/SI.POV.DDAY)
+
++ [Proportion of seats held by women in national parliaments (%)](http://data.worldbank.org/indicator/SG.GEN.PARL.ZS)
+
+
+
+
+## Population
+
 + [Net migration](http://data.worldbank.org/indicator/SM.POP.NETM)
 
 + [Percentage of Population in Rural Areas (in % of Total Population)](http://data.worldbank.org/indicator/SP.RUR.TOTL.ZS)
@@ -326,14 +339,6 @@ From the vast indicators provided by the World Bank the following indicators wer
 + [Population growth (annual %)](http://data.worldbank.org/indicator/SP.POP.GROW)
 
 + [Population in urban agglomerations of more than 1 million (% of total population)](http://data.worldbank.org/indicator/EN.URB.MCTY.TL.ZS)
-
-+ [Poverty gap at $2 a day (PPP) (%)](http://data.worldbank.org/indicator/SI.POV.GAP2)
-
-+ [Poverty gap at national poverty lines (%)](http://data.worldbank.org/indicator/SI.POV.NAGP)
-
-+ [Poverty headcount ratio at $1.25 a day (PPP) (% of population)](http://data.worldbank.org/indicator/SI.POV.DDAY)
-
-+ [Proportion of seats held by women in national parliaments (%)](http://data.worldbank.org/indicator/SG.GEN.PARL.ZS)
 
 + [Refugee population by country or territory of asylum](http://data.worldbank.org/indicator/SM.POP.REFG)
 
