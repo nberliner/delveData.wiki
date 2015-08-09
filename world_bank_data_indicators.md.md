@@ -73,17 +73,14 @@ From the vast indicators provided by the World Bank the following indicators wer
 
 
 
+## Government expenditure
+
+
+
 ## Economy
 
+### General
 + [Cash surplus/deficit (% of GDP)](http://data.worldbank.org/indicator/GC.BAL.CASH.GD.ZS)
-
-+ [Central government debt, total (% of GDP)](http://data.worldbank.org/indicator/GC.DOD.TOTL.GD.ZS)
-
-+ [Children in employment, female (% of female children ages 7-14)](http://data.worldbank.org/indicator/SL.TLF.0714.FE.ZS)
-
-+ [Children in employment, male (% of male children ages 7-14)](http://data.worldbank.org/indicator/SL.TLF.0714.MA.ZS)
-
-+ [Claims on central government (annual growth as % of broad money)](http://data.worldbank.org/indicator/FM.AST.CGOV.ZG.M3)
 
 + [Claims on other sectors of the domestic economy (annual growth as % of broad money)](http://data.worldbank.org/indicator/FM.AST.DOMO.ZG.M3)
 
@@ -96,8 +93,6 @@ From the vast indicators provided by the World Bank the following indicators wer
 + [Domestic credit to private sector (% of GDP)](http://data.worldbank.org/indicator/FS.AST.PRVT.GD.ZS)
 
 + [Ease of doing business index (1=most business-friendly regulations)](http://data.worldbank.org/indicator/IC.BUS.EASE.XQ)
-
-+ [Expense (% of GDP)](http://data.worldbank.org/indicator/GC.XPN.TOTL.GD.ZS)
 
 + [Exports of goods and services (% of GDP)](Exports of goods and services (% of GDP) )
 
@@ -117,20 +112,6 @@ From the vast indicators provided by the World Bank the following indicators wer
 
 + [Import value index (2000 = 100)](http://data.worldbank.org/indicator/TM.VAL.MRCH.XD.WD)
 
-+ [Income share held by fourth 20%](http://data.worldbank.org/indicator/SI.DST.04TH.20)
-
-+ [Income share held by highest 10%](http://data.worldbank.org/indicator/SI.DST.10TH.10)
-
-+ [Income share held by highest 20%](http://data.worldbank.org/indicator/SI.DST.05TH.20)
-
-+ [Income share held by lowest 10%](http://data.worldbank.org/indicator/SI.DST.FRST.10)
-
-+ [Income share held by lowest 20%](http://data.worldbank.org/indicator/SI.DST.FRST.20)
-
-+ [Income share held by second 20%](http://data.worldbank.org/indicator/SI.DST.02ND.20)
-
-+ [Income share held by third 20%](http://data.worldbank.org/indicator/SI.DST.03RD.20)
-
 + [Industry, value added (% of GDP)](http://data.worldbank.org/indicator/NV.IND.TOTL.ZS)
 
 + [Inflation, consumer prices (annual %)](http://data.worldbank.org/indicator/FP.CPI.TOTL.ZG)
@@ -139,19 +120,11 @@ From the vast indicators provided by the World Bank the following indicators wer
 
 + [Internationally-recognized quality certification (% of firms)](http://data.worldbank.org/indicator/IC.FRM.ISOC.ZS)
 
-+ [Labor force, total](http://data.worldbank.org/indicator/SL.TLF.TOTL.IN)
-
 + [Lending interest rate (%)](http://data.worldbank.org/indicator/FR.INR.LEND)
 
 + [Money and quasi money growth (annual %)](http://data.worldbank.org/indicator/FM.LBL.MQMY.ZG)
 
 + [New businesses registered (number)](http://data.worldbank.org/indicator/IC.BUS.NREG)
-
-+ [Personal remittances, received (current US$)](http://data.worldbank.org/indicator/BX.TRF.PWKR.CD.DT)
-
-+ [Private credit bureau coverage (% of adults)](http://data.worldbank.org/indicator/IC.CRD.PRVT.ZS)
-
-+ [Public credit registry coverage (% of adults)](http://data.worldbank.org/indicator/IC.CRD.PUBL.ZS)
 
 + [Real interest rate (%)](http://data.worldbank.org/indicator/FR.INR.RINR)
 
@@ -167,13 +140,63 @@ From the vast indicators provided by the World Bank the following indicators wer
 
 + [Tax payments (number)](http://data.worldbank.org/indicator/IC.TAX.PAYM)
 
++ [Total tax rate (% of commercial profits)](http://data.worldbank.org/indicator/IC.TAX.TOTL.CP.ZS)
+
++ [Trade in services (% of GDP)](http://data.worldbank.org/indicator/BG.GSR.NFSV.GD.ZS)
+
+
+
+
+### Social Impact
++ [Central government debt, total (% of GDP)](http://data.worldbank.org/indicator/GC.DOD.TOTL.GD.ZS)
+
++ [Claims on central government (annual growth as % of broad money)](http://data.worldbank.org/indicator/FM.AST.CGOV.ZG.M3)
+
++ [Expense (% of GDP)](http://data.worldbank.org/indicator/GC.XPN.TOTL.GD.ZS)
+
++ [Income share held by fourth 20%](http://data.worldbank.org/indicator/SI.DST.04TH.20)
+
++ [Income share held by highest 10%](http://data.worldbank.org/indicator/SI.DST.10TH.10)
+
++ [Income share held by highest 20%](http://data.worldbank.org/indicator/SI.DST.05TH.20)
+
++ [Income share held by lowest 10%](http://data.worldbank.org/indicator/SI.DST.FRST.10)
+
++ [Income share held by lowest 20%](http://data.worldbank.org/indicator/SI.DST.FRST.20)
+
++ [Income share held by second 20%](http://data.worldbank.org/indicator/SI.DST.02ND.20)
+
++ [Income share held by third 20%](http://data.worldbank.org/indicator/SI.DST.03RD.20)
+
++ [Personal remittances, received (current US$)](http://data.worldbank.org/indicator/BX.TRF.PWKR.CD.DT)
+
++ [Private credit bureau coverage (% of adults)](http://data.worldbank.org/indicator/IC.CRD.PRVT.ZS)
+
++ [Public credit registry coverage (% of adults)](http://data.worldbank.org/indicator/IC.CRD.PUBL.ZS)
+
 + [Total debt service (% of exports of goods, services and primary income)](http://data.worldbank.org/indicator/DT.TDS.DECT.EX.ZS)
 
 + [Total reserves (includes gold, current US$)](http://data.worldbank.org/indicator/FI.RES.TOTL.CD)
 
-+ [Total tax rate (% of commercial profits)](http://data.worldbank.org/indicator/IC.TAX.TOTL.CP.ZS)
 
-+ [Trade in services (% of GDP)](http://data.worldbank.org/indicator/BG.GSR.NFSV.GD.ZS)
+
+### Employment
++ [Children in employment, female (% of female children ages 7-14)](http://data.worldbank.org/indicator/SL.TLF.0714.FE.ZS)
+
++ [Children in employment, male (% of male children ages 7-14)](http://data.worldbank.org/indicator/SL.TLF.0714.MA.ZS)
+
++ [Labor force, total](http://data.worldbank.org/indicator/SL.TLF.TOTL.IN)
+
+
+
+
+
+
+
+
+
+
+
 
 
 
