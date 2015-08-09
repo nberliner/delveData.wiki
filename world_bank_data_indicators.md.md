@@ -41,7 +41,7 @@ From the vast indicators provided by the World Bank the following indicators wer
 
 
 
-## Land use and ecology
+## Land use and Ecology
 
 + [Agricultural land (% of land area)](http://data.worldbank.org/indicator/AG.LND.AGRI.ZS)
 
