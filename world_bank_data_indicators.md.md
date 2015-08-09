@@ -75,11 +75,26 @@ From the vast indicators provided by the World Bank the following indicators wer
 
 ## Government expenditure
 
++ [Expense (% of GDP)](http://data.worldbank.org/indicator/GC.XPN.TOTL.GD.ZS)
+
++ [Government expenditure on education, total (% of GDP)](http://data.worldbank.org/indicator/SE.XPD.TOTL.GD.ZS)
+
++ [Government expenditure on education, total (% of government expenditure)](http://data.worldbank.org/indicator/SE.XPD.TOTL.GB.ZS)
+
++ [Government expenditure per student, primary (% of GDP per capita)](http://data.worldbank.org/indicator/SE.XPD.PRIM.PC.ZS)
+
++ [Government expenditure per student, secondary (% of GDP per capita)](http://data.worldbank.org/indicator/SE.XPD.SECO.PC.ZS)
+
++ [Government expenditure per student, tertiary (% of GDP per capita)](http://data.worldbank.org/indicator/SE.XPD.TERT.PC.ZS)
+
++ [Military expenditure (% of central government expenditure)](http://data.worldbank.org/indicator/MS.MIL.XPND.ZS)
+
++ [Military expenditure (% of GDP)](http://data.worldbank.org/indicator/MS.MIL.XPND.GD.ZS)
 
 
 ## Economy
 
-### General
+#### General
 + [Cash surplus/deficit (% of GDP)](http://data.worldbank.org/indicator/GC.BAL.CASH.GD.ZS)
 
 + [Claims on other sectors of the domestic economy (annual growth as % of broad money)](http://data.worldbank.org/indicator/FM.AST.DOMO.ZG.M3)
@@ -147,12 +162,10 @@ From the vast indicators provided by the World Bank the following indicators wer
 
 
 
-### Social Impact
+#### Social Impact
 + [Central government debt, total (% of GDP)](http://data.worldbank.org/indicator/GC.DOD.TOTL.GD.ZS)
 
 + [Claims on central government (annual growth as % of broad money)](http://data.worldbank.org/indicator/FM.AST.CGOV.ZG.M3)
-
-+ [Expense (% of GDP)](http://data.worldbank.org/indicator/GC.XPN.TOTL.GD.ZS)
 
 + [Income share held by fourth 20%](http://data.worldbank.org/indicator/SI.DST.04TH.20)
 
@@ -180,24 +193,24 @@ From the vast indicators provided by the World Bank the following indicators wer
 
 
 
-### Employment
+#### Employment
 + [Children in employment, female (% of female children ages 7-14)](http://data.worldbank.org/indicator/SL.TLF.0714.FE.ZS)
 
 + [Children in employment, male (% of male children ages 7-14)](http://data.worldbank.org/indicator/SL.TLF.0714.MA.ZS)
 
 + [Labor force, total](http://data.worldbank.org/indicator/SL.TLF.TOTL.IN)
 
++ [Long-term unemployment, female (% of female unemployment)](http://data.worldbank.org/indicator/SL.UEM.LTRM.FE.ZS)
 
++ [Long-term unemployment, male (% of male unemployment)](http://data.worldbank.org/indicator/SL.UEM.LTRM.MA.ZS)
 
++ [Unemployment, female (% of female labor force) (modeled ILO estimate)](http://data.worldbank.org/indicator/SL.UEM.TOTL.FE.ZS)
 
++ [Unemployment, male (% of male labor force) (modeled ILO estimate)](http://data.worldbank.org/indicator/SL.UEM.TOTL.MA.ZS)
 
++ [Unemployment, total (% of total labor force) (modeled ILO estimate)](http://data.worldbank.org/indicator/SL.UEM.TOTL.ZS)
 
-
-
-
-
-
-
++ [Vulnerable employment, total (% of total employment)](http://data.worldbank.org/indicator/SL.EMP.VULN.ZS)
 
 
 
@@ -206,16 +219,6 @@ From the vast indicators provided by the World Bank the following indicators wer
 + [Children out of school, primary, female](http://data.worldbank.org/indicator/SE.PRM.UNER.FE)
 
 + [Children out of school, primary, male](http://data.worldbank.org/indicator/SE.PRM.UNER.MA)
-
-+ [Government expenditure on education, total (% of GDP)](http://data.worldbank.org/indicator/SE.XPD.TOTL.GD.ZS)
-
-+ [Government expenditure on education, total (% of government expenditure)](http://data.worldbank.org/indicator/SE.XPD.TOTL.GB.ZS)
-
-+ [Government expenditure per student, primary (% of GDP per capita)](http://data.worldbank.org/indicator/SE.XPD.PRIM.PC.ZS)
-
-+ [Government expenditure per student, secondary (% of GDP per capita)](http://data.worldbank.org/indicator/SE.XPD.SECO.PC.ZS)
-
-+ [Government expenditure per student, tertiary (% of GDP per capita)](http://data.worldbank.org/indicator/SE.XPD.TERT.PC.ZS)
 
 + [Gross intake ratio in first grade of primary education, female (% of relevant age group)](http://data.worldbank.org/indicator/SE.PRM.GINT.FE.ZS)
 
@@ -303,14 +306,6 @@ From the vast indicators provided by the World Bank the following indicators wer
 
 + [Literacy rate, youth total (% of people ages 15-24)](http://data.worldbank.org/indicator/SE.ADT.1524.LT.ZS)
 
-+ [Long-term unemployment, female (% of female unemployment)](http://data.worldbank.org/indicator/SL.UEM.LTRM.FE.ZS)
-
-+ [Long-term unemployment, male (% of male unemployment)](http://data.worldbank.org/indicator/SL.UEM.LTRM.MA.ZS)
-
-+ [Military expenditure (% of central government expenditure)](http://data.worldbank.org/indicator/MS.MIL.XPND.ZS)
-
-+ [Military expenditure (% of GDP)](http://data.worldbank.org/indicator/MS.MIL.XPND.GD.ZS)
-
 + [Mobile cellular subscriptions (per 100 people)](http://data.worldbank.org/indicator/IT.CEL.SETS.P2)
 
 + [Net migration](http://data.worldbank.org/indicator/SM.POP.NETM)
@@ -345,19 +340,11 @@ From the vast indicators provided by the World Bank the following indicators wer
 
 + [Total Population (in number of people)](http://data.worldbank.org/indicator/SP.POP.TOTL)
 
-+ [Unemployment, female (% of female labor force) (modeled ILO estimate)](http://data.worldbank.org/indicator/SL.UEM.TOTL.FE.ZS)
-
-+ [Unemployment, male (% of male labor force) (modeled ILO estimate)](http://data.worldbank.org/indicator/SL.UEM.TOTL.MA.ZS)
-
-+ [Unemployment, total (% of total labor force) (modeled ILO estimate)](http://data.worldbank.org/indicator/SL.UEM.TOTL.ZS)
-
 + [Urban population](http://data.worldbank.org/indicator/SP.URB.TOTL)
 
 + [Urban population (% of total)](http://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS)
 
 + [Urban poverty gap at national poverty lines (%)](http://data.worldbank.org/indicator/SI.POV.URGP)
-
-+ [Vulnerable employment, total (% of total employment)](http://data.worldbank.org/indicator/SL.EMP.VULN.ZS)
 
 
 
