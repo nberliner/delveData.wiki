@@ -41,7 +41,7 @@ From the vast indicators provided by the World Bank the following indicators wer
 
 
 
-## Land use and Ecology
+## Land use
 
 + [Agricultural land (% of land area)](http://data.worldbank.org/indicator/AG.LND.AGRI.ZS)
 
@@ -55,19 +55,24 @@ From the vast indicators provided by the World Bank the following indicators wer
 
 + [Fertilizer consumption (kilograms per hectare of arable land)](http://data.worldbank.org/indicator/AG.CON.FERT.ZS)
 
++ [Land area (sq. km)](http://data.worldbank.org/indicator/AG.LND.TOTL.K2)
+
++ [Permanent cropland (% of land area)](http://data.worldbank.org/indicator/AG.LND.CROP.ZS)
+
+
+
+
+## Ecology
+
 + [Fish species, threatened](http://data.worldbank.org/indicator/EN.FSH.THRD.NO)
 
 + [Forest area (% of land area)](http://data.worldbank.org/indicator/AG.LND.FRST.ZS)
 
 + [Forest area (sq. km)](http://data.worldbank.org/indicator/AG.LND.FRST.K2)
 
-+ [Land area (sq. km)](http://data.worldbank.org/indicator/AG.LND.TOTL.K2)
-
 + [Mammal species, threatened](http://data.worldbank.org/indicator/EN.MAM.THRD.NO)
 
 + [Marine protected areas (% of territorial waters)](http://data.worldbank.org/indicator/ER.MRN.PTMR.ZS)
-
-+ [Permanent cropland (% of land area)](http://data.worldbank.org/indicator/AG.LND.CROP.ZS)
 
 + [Plant species (higher), threatened](http://data.worldbank.org/indicator/EN.HPT.THRD.NO)
 
