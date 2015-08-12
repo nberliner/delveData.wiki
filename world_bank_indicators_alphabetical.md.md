@@ -64,7 +64,7 @@
 
 + [Expense (% of GDP)](http://data.worldbank.org/indicator/GC.XPN.TOTL.GD.ZS)
 
-+ [Exports of goods and services (% of GDP)](Exports of goods and services (% of GDP) )
++ [Exports of goods and services (% of GDP)](http://data.worldbank.org/indicator/NE.EXP.GNFS.ZS)
 
 + [External debt stocks, total (DOD, current US$)](http://data.worldbank.org/indicator/DT.DOD.DECT.CD)
 
