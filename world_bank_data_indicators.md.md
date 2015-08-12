@@ -74,7 +74,7 @@ From the vast indicators provided by the World Bank the following indicators wer
 
 + [Ease of doing business index (1=most business-friendly regulations)](http://data.worldbank.org/indicator/IC.BUS.EASE.XQ)
 
-+ [Exports of goods and services (% of GDP)](Exports of goods and services (% of GDP) )
++ [Exports of goods and services (% of GDP)](http://data.worldbank.org/indicator/NE.EXP.GNFS.ZS)
 
 + [External debt stocks, total (DOD, current US$)](http://data.worldbank.org/indicator/DT.DOD.DECT.CD)
 
