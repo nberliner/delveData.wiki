@@ -11,3 +11,4 @@ Currently the following data sources are integrated:
 
 + Migration and refugee data was obtained from the [UN Refugee Agency (UNHCR)](http://popstats.unhcr.org/en/overview) as well as from the [Organisation for Economic Co-operation and Development (OECD)](http://stats.oecd.org/). Both datasets should complement themselves and make the information more reliable. Note however that the OECD data is not available for the full time range.
 
++ In addition to the hard facts coming from the other databases I am interested in a more "subjective" measure. For this I am using an estimate of the number of newspaper articles published about 
